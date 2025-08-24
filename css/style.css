@@ -1,0 +1,138 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root
+{
+    --bg-color:#242323;
+    --text-color: black;
+    --primary-color:cadetblue;
+}
+[theme="dark"]
+{
+    background-color: var(--bg-color);
+    /* color: var(--text-color); */
+}
+
+[theme="light"]
+{
+    background-color: var(--primary-color);
+}
+
+body
+{
+    background-color: cadetblue;
+    position: relative;
+}
+.light_dark
+{
+    font-size: 25px;
+    position: absolute;
+    right: 10px;
+    top: 30px;
+}
+.col-md-12
+{
+    height: 74vh;
+}
+.col-md-4
+{
+    min-height: 250px;
+}
+
+i
+{
+    border-radius:50%;
+    cursor: pointer;
+}
+#plus
+{
+    width: 30px;
+    height: 30px;
+    color: #ffffff;
+    background-color:#061c2c;
+    position: absolute;
+    right: 50px;
+    bottom: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#closeNote
+{
+    color: rgb(68, 66, 66);
+    padding: 2px 4px;
+    background-color:rgba(95, 158, 160, 0.61) ;
+    position: absolute;
+    right: 5px;
+    top: 5px;
+}
+#deleteNote
+{
+    font-size: 16px;
+    color:#313131 ;
+    position: absolute;
+    right: 5px;
+    top: 5px;
+}
+.cap
+{
+    color: rgb(203, 203, 218);
+}
+#addNoteBtn,#updateNoteBtn
+{
+    background-color: cadetblue;
+    position: absolute;
+    right: 20px;
+    bottom: 40px;
+}
+#addNoteBtn:hover,#updateNoteBtn:hover
+{
+    border:cadetblue solid 2px ;
+    background-color: transparent;
+    color:cadetblue !important;
+}
+.note
+{
+    height: 350px;
+}
+.layer
+{
+    background-color: rgba(0, 0, 0, 0.3);
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+}
+.form-control
+{
+    width: 90%;
+}
+.form-control:focus
+{
+    box-shadow: none;
+}
+main
+{
+    min-height: calc( 100vh - 156px);
+}
+.complete
+{
+    font-size: 20px;
+}
+.note-content, .title
+{
+    word-break: break-all;
+
+}
+#dark
+{
+    text-shadow: 0px 0px 10px #061c2c;
+}
+#light
+{
+    text-shadow: 0px 0px 10px yellow;
+}
